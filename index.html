@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waste Classifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Waste Classifier</h1>
+    <p class="subtitle">Upload an image to classify it as Biodegradable, Non Biodegradable, or No Object Detected.</p>
+
+    <div class="card">
+      <input type="file" id="imageUpload" accept="image/*" />
+      <button id="predictBtn">Predict</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </div>
+
+    <div class="preview-section">
+      <img id="previewImage" alt="Uploaded preview" />
+      <p id="status">Model not loaded yet...</p>
+    </div>
+
+    <div class="result-card">
+      <h2>Prediction Results</h2>
+      <div id="label-container"></div>
+      <div id="top-result"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.7.4/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
